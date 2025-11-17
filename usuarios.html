@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sitio Pop art</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="index.html">
+        <img src="assets/images/icono12.png" alt="pop art" class="logo-img" />
+      </a>
+      <nav>
+        <ul>
+          <li><a href="sobrenosotros.html">sobre nosotros</a></li>
+          <li><a href="galeria.html">galeria</a></li>
+          <li><a href="historiapopart.html">historia</a></li>
+          <li><a href="exposiciones.html">exposiciones</a></li>
+          <li><a href="catalogo.html">catálogo</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="usuarios-main">
+      <div class="container usuarios-layout">
+        <!-- COLUMNA REGISTRO -->
+        <section class="usuarios-card">
+          <h2>Registrate</h2>
+          <p class="usuarios-texto">
+            Creá tu cuenta para acceder al catálogo exclusivo de piezas Pop Art.
+          </p>
+
+          <!-- IMPORTANTE: más adelante este action va a ser registro.php -->
+          <form action="registro.php" method="post" class="contacto-formulario">
+            <label>
+              Nombre
+              <input type="text" name="nombre" required />
+            </label>
+
+            <label>
+              Apellido
+              <input type="text" name="apellido" required />
+            </label>
+
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+
+            <label>
+              Usuario
+              <input type="text" name="usuario" required />
+            </label>
+
+            <label>
+              Contraseña
+              <input type="password" name="password" required />
+            </label>
+
+            <label>
+              ¿Recibir newsletter?
+              <select name="newsletter">
+                <option value="">-- Seleccionar --</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+              </select>
+            </label>
+
+            <button type="submit">Crear cuenta</button>
+          </form>
+        </section>
+
+        <!-- COLUMNA LOGIN -->
+        <section class="usuarios-card usuarios-card--login">
+          <h2>Iniciá sesión</h2>
+          <p class="usuarios-texto">
+            Si ya tenés usuario, ingresá para ver el catálogo y las novedades.
+          </p>
+
+          <!-- IMPORTANTE: más adelante este action va a ser login.php -->
+          <form action="login.php" method="post" class="contacto-formulario">
+            <label>
+              Usuario
+              <input type="text" name="usuario" required />
+            </label>
+
+            <label>
+              Contraseña
+              <input type="password" name="password" required />
+            </label>
+
+            <button type="submit">Entrar</button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 — Sitio web sobre el Pop Art. Trabajo de cursada.</p>
+        <nav class="footer-nav">
+          <a href="historiapopart.html">Historia</a> ·
+          <a href="galeria.html">Galería</a> ·
+          <a href="exposiciones.html">Exposiciones</a> ·
+          <a href="sobrenosotros.html">Sobre nosotros</a> ·
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
